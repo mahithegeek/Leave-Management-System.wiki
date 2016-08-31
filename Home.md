@@ -1,13 +1,26 @@
 Welcome to the Leave-Management-System wiki!
- Following is the description of Web-Service APIs and JSON params needed.
+ Following is the description of Web-Service APIs and JSON params needed.These are POST APIs
+Every API requires a accessToken retrieved from Google OAuth (currently google but can be extended to other services) in the request body as following : 
 
-1. applyLeave - this API is used to submit a leave request. It expects a authenticated user and expects the following JSON data as part of the request: 
+{
+   tokenID = "ABCD"
+}
+
+TokenID is validated and the associated user is authorised and depending on the access rights, the API is executed. If the user has limited access rights, appropriate error will be thrown.
+
+1. login - API would be "http://serverurl/login"
+Login API expects only the tokenID in the request body.User is validated against the database and appropriate response is sent.
+2. getUsers - "http://serverurl/getUsers"
+API to get list of employees reporting to the user and their available leaves. It expects tokenID in the request body.
+
+3.applyLeave - "http://serverurl/applyLeave"
+This API is used to submit a leave request. It expects a authenticated user and expects the following JSON data as part of the request: 
 
     "leave" : {
     "fromDate" : "16/08/2016",
     "toDate" : "19/08/2016",
     "isHalfDay" : true,
-    "type" : "1",
+    "type" : "Vacation",
     "empid" : ""
     
   }
