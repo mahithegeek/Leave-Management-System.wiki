@@ -21,7 +21,7 @@ This API is used to submit a leave request. It expects a authenticated user and 
     "toDate" : "19/08/2016",
     "isHalfDay" : true,
     "type" : "Vacation",
-    "empid" : ""
+    "empid" : "1234"
     
   }
 
