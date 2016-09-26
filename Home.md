@@ -16,11 +16,14 @@ API to get list of employees reporting to the user and their available leaves. I
 3.applyLeave - "http://serverurl/applyLeave"
 This API is used to submit a leave request. It expects a authenticated user and expects the following JSON data as part of the request: 
 
+{
+     "tokenID" : "ABCD123",
     "leave" : {
     "fromDate" : "16/08/2016",
     "toDate" : "19/08/2016",
     "isHalfDay" : true,
     "type" : "Vacation"
+   }
 }
    
 
