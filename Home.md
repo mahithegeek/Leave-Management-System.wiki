@@ -20,9 +20,7 @@ This API is used to submit a leave request. It expects a authenticated user and 
     "fromDate" : "16/08/2016",
     "toDate" : "19/08/2016",
     "isHalfDay" : true,
-    "type" : "Vacation",
-    "empid" : "1234"
-    
-  }
+    "type" : "Vacation"
+   }
 
 It returns errors if any of the input params is invalid. If "isHalfDay" is true the API considers only fromDate for the leave request.
