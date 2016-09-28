@@ -27,7 +27,7 @@ This API is used to submit a leave request. It expects a authenticated user and 
 }
 It returns errors if any of the input params is invalid. If "isHalfDay" is true the API considers only fromDate for the leave request.
 
-4. availableLeaves - "http://serverurl/availableLeaves"
+4.availableLeaves - "http://serverurl/availableLeaves"
 This API retrieves the available leaves for the user determined by the tokenID passed in the request. This API expects only the tokenID in the body 
 {
    tokenID = "ABCD"
