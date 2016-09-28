@@ -10,6 +10,7 @@ TokenID is validated and the associated user is authorised and depending on the 
 
 **1. **login**** - API would be "http://serverurl/login"
 Login API expects only the tokenID in the request body.User is validated against the database and appropriate response is sent.
+
 **2. **users**** - "http://serverurl/users"
 API to get list of employees reporting to the user and their available leaves. It expects tokenID in the request body.
 
