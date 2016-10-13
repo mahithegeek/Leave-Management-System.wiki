@@ -41,3 +41,12 @@ This API retrieves all the leave requests that came in to the user (typically a 
 }
 
 The response would contain a JSON with all the leave requests like this:
+
+
+**6.**approveLeave**** - "http://serverurl/approveLeave"
+This API enables to approve any pending requests and hence updates the total leaves of the user. The request needs tokenID along with the request id of the request that was returned earlier in the "leaveRequests" API.
+{
+    tokenID = "ABCD",
+    requestID = 12
+}
+
